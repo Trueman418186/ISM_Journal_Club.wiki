@@ -5,7 +5,7 @@
 # Form
 The meeting is divided into two sections:
 
-1. at most 40 min talk
+1. At most 40 min talk
 2. 20 min discussion
 
 # Talk
