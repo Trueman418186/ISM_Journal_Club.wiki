@@ -15,3 +15,6 @@ The meeting is divided into two sections:
 # Agenda 
 The agenda comes into effect on December 2nd, 2021
 
+# Members
+* SOC: Chao-Wei Tsai (NAOC), Jingwen Wu (NAOC), Lei Qian (NAOC), Zheng Zheng (NAOC)
+* LOC: Cuihuan Li (NAOC), Yongkun Zhang (NAOC), Dr. Hongying Chen (NAOC), Jiayi Wo (NAOC), Guodong, Li (NAOC), Kangzhi Lou (NAOC), Linjing Feng (NAOC), Yinghui Zheng (NAOC), Dr. Pei Zuo (KIAA), Chenxi Wang (NJU)
