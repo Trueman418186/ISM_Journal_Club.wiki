@@ -8,9 +8,9 @@ The meeting is divided into two sections:
 1. At most 40 min talk
 2. 20 min discussion
 
-# Talk
+## Talk
 
-# Discussion
+## Discussion
 
 # Agenda 
 The agenda comes into effect on December 2nd, 2021
