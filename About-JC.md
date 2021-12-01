@@ -10,7 +10,7 @@ The meeting is divided into two sections:
 
 # Talk
 
-# discussion
+# Discussion
 
 # Agenda 
 The agenda comes into effect on December 2nd, 2021
